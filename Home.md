@@ -14,4 +14,7 @@ cat <file name>
 vi <file name>
 cd - change directory
 
+stop docker
+restart docker
+
 
